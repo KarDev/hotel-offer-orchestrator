@@ -1,5 +1,5 @@
 import axios from 'axios';
-import { Hotel, SupplierResponse } from '../types/hotel';
+import { SupplierResponse } from '../types/hotel';
 import logger from '../utils/logger';
 
 const BASE_URL = process.env.BASE_URL || 'http://localhost:3000';
